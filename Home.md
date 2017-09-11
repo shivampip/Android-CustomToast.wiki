@@ -1,7 +1,7 @@
 Welcome to the Android-CustomToast wiki!
 
-##  **Setup**
-### *** Gradle dependency** (recommended)
+##  **1. Setup**
+### Gradle dependency (recommended)
 
   -  Add the following to your project level `build.gradle`:
  
@@ -39,7 +39,7 @@ dependencies {
 </dependency>
 ```
 
-## Showing custom toast in your project
+## 2. Showing custom toast in your project
 
 Either you can use predefined toast (Easy to call) or you can customize the toast  
 
