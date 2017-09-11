@@ -1,7 +1,7 @@
 Welcome to the Android-CustomToast wiki!
 
 ##  **Setup**
-### **1. Gradle dependency** (recommended)
+### *** Gradle dependency** (recommended)
 
   -  Add the following to your project level `build.gradle`:
  
@@ -20,7 +20,7 @@ dependencies {
 }
 ```
 
-**2. Maven**
+***  Maven**
 - Add the following to the `<repositories>` section of your `pom.xml`:
 
  ```xml
