@@ -20,7 +20,7 @@ dependencies {
 }
 ```
 
-***  Maven**
+**Maven**
 - Add the following to the `<repositories>` section of your `pom.xml`:
 
  ```xml
