@@ -1,6 +1,6 @@
 Welcome to the Android-CustomToast wiki!
 
-## # **Setup**
+##  **Setup**
 ### **1. Gradle dependency** (recommended)
 
   -  Add the following to your project level `build.gradle`:
@@ -39,12 +39,13 @@ dependencies {
 </dependency>
 ```
 
-## Documentation
+## Showing custom toast in your project
+
+Either you can use predefined toast (Easy to call) or you can customize the toast  
 
 **For using predefined Toast**
 
 Refer to the above table (Code and Output)
-
 
 **For using Custom Toast**
 
@@ -57,6 +58,9 @@ Refer to the above table (Code and Output)
                 .gravity(Gravity.CENTER)
                 .radius(80,0,0,80)
                 .show();
+
+Different methods and their use
+Apply there method to `new CT.Builder(this, "Your message")`
 
 | Method  | Use |
 | ------------- | ------------- |
